@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0007-reverse-integer) |
 | [0343-integer-break](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0343-integer-break) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Greedy
