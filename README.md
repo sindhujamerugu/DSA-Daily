@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0007-reverse-integer) |
 | [0343-integer-break](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0343-integer-break) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Greedy
 |  |
@@ -15,4 +16,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0343-integer-break](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0343-integer-break) |
+## Hash Table
+|  |
+| ------- |
+| [2729-check-if-the-number-is-fascinating](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2729-check-if-the-number-is-fascinating) |
 <!---LeetCode Topics End-->
