@@ -32,4 +32,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0056-merge-intervals) |
+## String
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
