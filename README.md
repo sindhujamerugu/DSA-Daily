@@ -11,11 +11,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0343-integer-break](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0343-integer-break) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
