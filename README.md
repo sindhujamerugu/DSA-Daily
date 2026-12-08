@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0056-merge-intervals) |
+| [2256-minimum-average-difference](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2256-minimum-average-difference) |
 ## Sorting
 |  |
 | ------- |
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
