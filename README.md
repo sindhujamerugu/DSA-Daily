@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0007-reverse-integer) |
+| [0319-bulb-switcher](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0343-integer-break) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2256-minimum-average-difference) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
