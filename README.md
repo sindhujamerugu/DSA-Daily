@@ -23,15 +23,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2729-check-if-the-number-is-fascinating](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2729-check-if-the-number-is-fascinating) |
+| [3842-toggle-light-bulbs](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0056-merge-intervals) |
 | [2256-minimum-average-difference](https://github.com/sindhujamerugu/DSA-Daily/tree/master/2256-minimum-average-difference) |
+| [3842-toggle-light-bulbs](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/0056-merge-intervals) |
+| [3842-toggle-light-bulbs](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
@@ -49,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/sindhujamerugu/DSA-Daily/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
